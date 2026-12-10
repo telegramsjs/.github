@@ -16,22 +16,21 @@
 To install `TelegramsJS` and its related libraries, you can use npm or yarn:
 
 ```bash
-npm install telegramsjs @telegram.ts/collection @telegram.ts/types @telegram.ts/emoji @telegram.ts/formatters
+npm install telegramsjs @telegram.ts/collection @telegram.ts/types @telegram.ts/formatters
 ```
 
 or
 
 ```bash
-yarn add telegramsjs @telegram.ts/collection @telegram.ts/types @telegram.ts/emoji @telegram.ts/formatters
+yarn add telegramsjs @telegram.ts/collection @telegram.ts/types @telegram.ts/formatters
 ```
 
-For more detailed usage and examples, refer to the [documentation](https://telegramsjs.vercel.app).
+For more detailed usage and examples, refer to the [documentation](https://telegramsjs.dev/).
 
 ## Related Libraries
 
 - **[@telegram.ts/collection](https://github.com/telegramsjs/collection)**: Collection utilities for `TelegramsJS`.
 - **[@telegram.ts/types](https://github.com/telegramsjs/types)**: `TypeScript` types for Telegram API objects.
-- **[@telegram.ts/emoji](https://github.com/telegramsjs/emoji)**: Emoji utilities for `TelegramsJS`.
 - **[@telegram.ts/formatters](https://github.com/telegramsjs/formatters)**: Formatters for text and messages in `TelegramsJS`.
 
 ## Contribution
